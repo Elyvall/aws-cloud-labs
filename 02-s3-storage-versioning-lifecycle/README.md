@@ -10,7 +10,7 @@ Hands-on lab configuring a private **Amazon S3** bucket with security best pract
 | :--- | :--- |
 | **Bucket Type** | General purpose |
 | **Region** | `ca-central-1` (Canada Central) |
-| **Bucket Name** | `aws-clf02-lab-s6-2026-xxxx` (globally unique) |
+| **Bucket Name** | `aws-clf02-lab-s6-2026-ely` |
 | **Object Ownership** | ACLs disabled (*Bucket owner enforced*) |
 | **Block Public Access** | **Block all public access** (all 4 settings enabled) |
 | **Default Encryption** | SSE-S3 (Amazon S3 managed keys) |
