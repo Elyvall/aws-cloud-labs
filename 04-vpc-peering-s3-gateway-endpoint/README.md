@@ -47,6 +47,14 @@ Studied without deploying paid resources:
 
 ---
 
+## 📁 Scripts & Config Templates
+
+* [`scripts/ssh-config.example`](./scripts/ssh-config.example) — OpenSSH `ProxyJump` template for connecting to `EC2-B` via `EC2-A` without copying the private key (test with `ssh s09-a`, `hostname -I`, `exit`, `ssh s09-b`, `hostname -I`, and `aws --version`).
+* [`scripts/test-s3-endpoint.sh`](./scripts/test-s3-endpoint.sh) — AWS CLI validation script to run on `EC2-B` (`chmod +x test-s3-endpoint.sh && ./test-s3-endpoint.sh <YOUR_BUCKET_NAME> us-east-2`).
+* [`policies/s09-read-report-policy.json`](./policies/s09-read-report-policy.json) — Least-privilege IAM inline policy allowing only `s3:GetObject` on `rapport.txt`.
+
+---
+
 ## 🧹 Resource Cleanup & Cost Control
 * Terminated `EC2-A` and `EC2-B` instances and verified no unattached EBS volumes remained.
 * Deleted `S09-S3-Gateway` endpoint and `S09-Peer` peering connection (removing associated prefix list and peering routes).
