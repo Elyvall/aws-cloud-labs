@@ -1,0 +1,15 @@
+# Add this block to ~/.ssh/config (Windows: %USERPROFILE%\.ssh\config)
+# Keep your private key local only (chmod 400 ~/.ssh/S09-key.pem on Linux/macOS)
+
+Host s09-a
+    HostName <EC2_A_PUBLIC_IP>
+    User ec2-user
+    IdentityFile "~/.ssh/S09-key.pem"
+    IdentitiesOnly yes
+
+Host s09-b
+    HostName <EC2_B_PRIVATE_IP>
+    User ec2-user
+    IdentityFile "~/.ssh/S09-key.pem"
+    IdentitiesOnly yes
+    ProxyJump s09-a
